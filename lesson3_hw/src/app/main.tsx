@@ -1,7 +1,7 @@
 import { createRoot } from "react-dom/client"
 import "./index.css"
-import { App } from "./App"
-import { ThemeProvider } from "./providers/theme-provider"
+import { App } from "./App.tsx"
+import { ThemeProvider } from "../app/providers/theme-provider.tsx"
 
 createRoot(document.getElementById("root")!).render(
   <ThemeProvider defaultTheme="light">
