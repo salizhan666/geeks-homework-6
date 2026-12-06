@@ -1,5 +1,5 @@
-import { Home } from "@/pages/home";
-import { Flex } from 'antd'
+import { Flex } from "antd"
+import { Home } from "../pages/home"
 
 export function App() {
 
