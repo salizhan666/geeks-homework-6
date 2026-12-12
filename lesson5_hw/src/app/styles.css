@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "mark-windows-7-ui/tailwind.css";
+
+@layer base {
+  body {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #f3f9ff, #dcebf8);
+    color: #172f49;
+    font-family: "Segoe UI", system-ui, sans-serif;
+  }
+}
