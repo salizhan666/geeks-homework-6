@@ -1,0 +1,43 @@
+@import '@fontsource-variable/manrope';
+
+:root {
+  --text: #201e29;
+  --secondary: #605e6d;
+  --border: #e6e5ec;
+  --accent: #6740de;
+  background: #fff;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --text: #faf8ff;
+    --secondary: #c4bfd4;
+    --border: #434052;
+    --accent: #c2adff;
+    background: #18171e;
+  }
+}
+
+body {
+  width: min(90%, 1080px);
+  margin: auto;
+  font: 500 1rem/1.6 'Manrope Variable', sans-serif;
+  color: var(--text);
+}
+
+h1, h2, p, dl, dd { margin: 0; }
+
+a {
+  color: inherit;
+  text-decoration: none;
+  padding-block: 10px;
+}
+
+a:hover { color: var(--accent); }
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
